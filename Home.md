@@ -1,4 +1,5 @@
 <img width="512" alt="Chaika-Logo" src="https://github.com/user-attachments/assets/c48abb0f-7d2e-4775-8206-233a9e9706c5">
+**Скачать логотип**:
 [Скачать логотип проекта](https://github.com/user-attachments/assets/c48abb0f-7d2e-4775-8206-233a9e9706c5)
 # Проект "Чайка" - система управления и анализа товарных операций
 
