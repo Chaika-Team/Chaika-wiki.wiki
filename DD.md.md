@@ -14,14 +14,12 @@
    - Поддержка операций добора и учета.
    - Инвентаризация.
 
-## Диаграммы последовательностей:
-1. **Авторизация пользователя**:
-   ```mermaid
-   sequenceDiagram
-   participant User
-   participant App
-   participant Server
-   User ->> App: Ввод логина и пароля
-   App ->> Server: Отправка данных
-   Server ->> App: Проверка аутентификации
-   App ->> User: Переход на главную страницу
+## Диаграммы пользовательского пути:
+1. **До ввода системы "Чайка":**
+
+![Chaika_User_roadmap](https://github.com/user-attachments/assets/a5b5acf3-e12d-4088-9cfb-dfbbf10100fc)
+
+2. **При использовании системы "Чайка":**
+
+![Chaika_User_roadmap_new](https://github.com/user-attachments/assets/35c53bbb-0bee-43bf-91fc-fbfde45cd078)
+
