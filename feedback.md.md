@@ -41,7 +41,7 @@
 7. Ожидайте, пока ваши изменения будут проверены командой проекта.
 
 ### Рекомендации для контрибьюторов:
-- Следуйте стандартам оформления кода, указанным в разделе [Contribution Guide](https://github.com/<your-repo>/wiki/Contribution_Guide).
+- Следуйте стандартам оформления кода, указанным в разделе [Contribution Guide](https://github.com/Chaika-Team/Chaika-wiki/wiki/Contribution_Guide).
 - Старайтесь писать понятные и описательные комментарии к коду.
 - Поддерживайте актуальную документацию, если вносите изменения в функционал системы.
 
@@ -56,7 +56,7 @@
 Если у вас возникли вопросы или предложения, вы можете связаться с нами через следующие каналы:
 
 - **Email**: [contact@chaika-project.com](mailto:contact@chaika-project.com)
-- **Обсуждения**: [Discussions проекта](https://github.com/<your-repo>/discussions)
-- **Github Issues**: [Оставить Issue](https://github.com/<your-repo>/issues)
+- **Обсуждения**: [Discussions проекта](https://github.com/Chaika-Team/Chaika-wiki/discussions)
+- **Github Issues**: [Оставить Issue](https://github.com/Chaika-Team/Chaika-wiki/issues)
 
 Спасибо за участие в развитии проекта "Чайка"!
